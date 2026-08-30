@@ -1,4 +1,6 @@
-# 🚗 HopeCar Dashboard
+<img src="assets/logo.png" alt="HopeCar" width="90" />
+
+# HopeCar Dashboard
 
 Dashboard em Streamlit com os indicadores semanais da operação do
 **HopeCar** (transporte por aplicativo), montado pro parceiro acompanhar
