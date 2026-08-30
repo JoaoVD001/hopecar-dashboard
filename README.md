@@ -10,21 +10,41 @@ Você exporta os relatórios Excel do painel admin toda semana, solta na
 pasta do Google Drive, e o dashboard busca tudo sozinho, sem passo
 manual no meio, sem planilha pra montar.
 
-![Preview do dashboard](assets/preview.jpg)
-
-*Valores e números removidos do print acima por serem dados sensíveis da operação.*
+*Nos prints abaixo, valores e números foram removidos por serem dados sensíveis da operação.*
 
 ## O que tem no dashboard
 
-5 abas, cada uma puxando de um ou mais relatórios do painel admin:
+5 abas, cada uma puxando de um ou mais relatórios do painel admin.
 
-| Aba | O que mostra |
-|---|---|
-| **Visão Geral** | Total de solicitações, faturamento, km rodados, status por filial e serviço |
-| **Prestadores** | % de aceite/recusa, ranking de performance, prestadores inativos |
-| **Operação** | Corridas bem/mal sucedidas, cancelamentos por motivo, corridas acima do valor estimado |
-| **Clientes** | Novos cadastros por dia/cidade/horário (com mapa), funil de ativação |
-| **Eficiência** | Tempo de espera entre criação e início da corrida |
+### Visão Geral
+
+Total de solicitações, faturamento, km rodados, solicitações por filial, status das corridas e a evolução ao longo da semana.
+
+![Aba Visão Geral](assets/preview_visao_geral.jpg)
+
+### Prestadores
+
+% de aceite e recusa dos prestadores (geral e por prestador), ranking de performance e lista de prestadores inativos.
+
+![Aba Prestadores](assets/preview_prestadores.jpg)
+
+### Operação
+
+Corridas bem e mal sucedidas, faturamento das corridas finalizadas, cancelamentos por motivo e corridas com valor acima do estimado.
+
+![Aba Operação](assets/preview_operacao.jpg)
+
+### Clientes
+
+Novos cadastros por dia, por cidade (com mapa) e por horário do dia, além do funil de ativação de clientes novos.
+
+![Aba Clientes](assets/preview_clientes.jpg)
+
+### Eficiência
+
+Tempo médio entre a criação e o início da solicitação, com a evolução na semana e a distribuição desse tempo.
+
+![Aba Eficiência](assets/preview_eficiencia.jpg)
 
 Outros recursos:
 - **Seletor de semana**: dá pra voltar e ver qualquer semana já exportada, não só a mais recente
