@@ -10,7 +10,9 @@ Você exporta os relatórios Excel do painel admin toda semana, solta na
 pasta do Google Drive, e o dashboard busca tudo sozinho — sem passo
 manual no meio, sem planilha pra montar.
 
-<!-- Prints do dashboard aqui -->
+![Preview do dashboard](assets/preview.jpg)
+
+*Valores e números removidos do print acima por serem dados sensíveis da operação.*
 
 ## O que tem no dashboard
 
