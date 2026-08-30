@@ -314,7 +314,9 @@ def checar_senha() -> bool:
         return True
 
     with st.container(key="login_card"):
-        cabecalho_marca()
+        col_esq, col_logo, col_dir = st.columns([1, 1.4, 1])
+        with col_logo:
+            st.image("assets/logo.png", use_container_width=True)
         st.markdown('<p class="hc-login-sub">Painel do Parceiro</p>', unsafe_allow_html=True)
         senha = st.text_input("Senha de acesso", type="password", label_visibility="collapsed", placeholder="Senha de acesso")
         if st.button("Entrar", use_container_width=True):
