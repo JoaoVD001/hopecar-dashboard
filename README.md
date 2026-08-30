@@ -7,7 +7,7 @@ Dashboard em Streamlit com os indicadores semanais da operação do
 sem precisar entrar no painel admin.
 
 Você exporta os relatórios Excel do painel admin toda semana, solta na
-pasta do Google Drive, e o dashboard busca tudo sozinho — sem passo
+pasta do Google Drive, e o dashboard busca tudo sozinho, sem passo
 manual no meio, sem planilha pra montar.
 
 ![Preview do dashboard](assets/preview.jpg)
