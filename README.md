@@ -57,9 +57,14 @@ Outros recursos:
 2. O Google Drive Desktop sincroniza os arquivos automaticamente pra
    pasta `HopeCar_Relatórios`.
 3. O dashboard identifica cada relatório pelo prefixo no nome do
-   arquivo (ex: `09_solicitacoes_2026-08-27.xlsx`) e busca o mais
+   arquivo (ex: `sol_solicitacoes_2026-08-30.xlsx`) e busca o mais
    recente de cada tipo direto pela API do Google Drive, sem passo
    manual no meio.
+
+**Convenção da semana**: a semana sempre fecha de segunda a domingo. A
+data no nome do arquivo é sempre a do **domingo** (data de fechamento),
+não a data em que você exportou. Ex: pra semana de 24/08 (segunda) a
+30/08 (domingo), todos os arquivos levam `2026-08-30` no nome.
 
 ### Relatórios usados hoje
 
